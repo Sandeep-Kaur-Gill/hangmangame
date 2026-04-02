@@ -1,0 +1,54 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+
+#hangmanImg {
+  width: 200px;
+  margin: 20px;
+  animation: fadeIn 1s ease-in;
+}
+
+#wordDisplay {
+  font-size: 30px;
+  letter-spacing: 10px;
+  margin: 20px 0;
+}
+
+#hint {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+#message {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: #ff4757;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e84118;
+}
